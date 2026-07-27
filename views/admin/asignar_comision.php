@@ -168,6 +168,7 @@ $docentes_js = json_encode(array_map(fn($d) => [
         <nav class="sidebar-nav">
             <a href="dashboard.php">📊 Dashboard</a>
             <a href="usuarios.php">👥 Usuarios</a>
+            <a href="vistas.php">🔍 Vistas SQL</a>
             <a href="materias.php">📚 Materias</a>
             <a href="comisiones.php">🏫 Comisiones</a>
             <a href="asignar_comision.php" class="active">➕ Asignar Comisión</a>

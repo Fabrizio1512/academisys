@@ -84,6 +84,7 @@ foreach ($stmt_al->fetchAll() as $row) {
         <nav class="sidebar-nav">
             <a href="dashboard.php">📊 Dashboard</a>
             <a href="usuarios.php">👥 Usuarios</a>
+            <a href="vistas.php">🔍 Vistas SQL</a>
             <a href="materias.php">📚 Materias</a>
             <a href="comisiones.php" class="active">🏫 Comisiones</a>
             <a href="asignar_comision.php">➕ Asignar Comisión</a>

@@ -15,7 +15,7 @@ try {
             PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
             // Devuelve filas como arrays asociativos
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-            // Desactiva emulación de prepared statements (más seguro)
+            // Desactiva emulación de prepared statements
             PDO::ATTR_EMULATE_PREPARES   => false,
         ]
     );
